@@ -1,0 +1,7 @@
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\bin\Debug\Examen-Fibonacci.exe.config
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\bin\Debug\Examen-Fibonacci.exe
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\bin\Debug\Examen-Fibonacci.pdb
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\obj\Debug\Examen-Fibonacci.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\obj\Debug\Examen-Fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\obj\Debug\Examen-Fibonacci.exe
+C:\Users\pc\Desktop\P.o.o.24\Examen-Fibonacci\obj\Debug\Examen-Fibonacci.pdb
